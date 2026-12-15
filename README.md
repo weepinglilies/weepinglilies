@@ -1,2 +1,2 @@
 
-<img src="https://i.postimg.cc/QtVwxK3S/Untitled910-20261211211616.png" width=300 height=300>
+<img src="https://i.postimg.cc/QtVwxK3S/Untitled910-20261211211616.png" width=300 height=300> ㅤ 　ㅤ <a href="https://https://github.com/pt-friendships">w-cgc </a> 　<a href="https://github.com/fans-town">medkits biggest fan </a> 　 <a href="https://github.com/ship-town">Num.1 Medkit soulbounder AND Angel bow x Medkit shipper! </a> <a href="https://github.com/THE-TEMPIST"> popular players + chronically online players + prettiest github ♡ </a> <a href="https://github.com/bug-town"> always afk / offtab + the prettiest skins ever + @weepinglilies is medkit ! </a> <a href="https://github.com/piddlesjet">POPULAR PEOPLE + ALWAYS ONLINE + PRETTIEST LAYOUTS + CUDDLE BUGS </a>
